@@ -62,7 +62,7 @@ export const profileData = {
       "Volunteering or mentoring",
       "Team sports",
       "Running",
-      "Blogging or content creation"
+      "Content creation"
     ]
   },
 
